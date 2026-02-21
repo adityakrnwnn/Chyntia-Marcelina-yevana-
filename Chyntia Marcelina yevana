@@ -1,0 +1,88 @@
+# Chyntia-Marcelina-yevana-
+......
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Chyntia Marcelina Yevana ❤️</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #fdf2f2;
+            color: #4a4a4a;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            background: white;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(255, 182, 193, 0.4);
+            border: 1px solid #ffdae0;
+        }
+        h1 { color: #d63384; font-size: 1.8em; margin-bottom: 10px; }
+        .photo-frame {
+            width: 220px;
+            height: 220px;
+            border: 8px solid #fff;
+            outline: 2px solid #ffb6c1;
+            border-radius: 50%;
+            margin: 25px auto;
+            overflow: hidden;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+        .photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+        .message {
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-top: 20px;
+            color: #555;
+        }
+        .highlight { color: #d63384; font-weight: bold; }
+        .footer { font-size: 0.9em; margin-top: 30px; color: #aaa; }
+        button {
+            background: linear-gradient(45deg, #ff69b4, #ffb6c1);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        button:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Chyntia Marcelina Yevana</h1>
+    
+    <div class="photo-frame">
+        <img src="https://via.placeholder.com/300" alt="Chyntia">
+    </div>
+
+    <p class="message" id="msg">
+        Aku cuma mau bilang... <br>
+        Memilikimu dalam hidupku adalah pencapaian terbaikku. <br>
+        Aku sangat <span class="highlight">bangga</span> memilikimu.
+    </p>
+
+    <button onclick="revealLove()">Klik di sini</button>
+    
+    <div class="footer">Dibuat khusus untukmu ✨</div>
+</div>
+
+<script>
+    function revealLove() {
+        document.getElementById('msg').innerHTML = "Chyntia, terima kasih sudah menjadi pribadi yang luar biasa. Cara kamu berjuang, cara kamu tersenyum, dan caramu menyayangi membuatku sadar betapa beruntungnya aku. Aku bangga memanggilmu milikku. ❤️";
+        document.querySelector('button').style.display = 'none';
+    }
+</script>
+
+</body>
+</html>
